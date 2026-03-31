@@ -46,7 +46,7 @@ export default function LandingPage() {
             description="Experience Formula 1-style racing on our half-mile asphalt track with 27 challenging turns. Open for all ages and family fun."
             buttons={[{ text: "Book Your Race", href: "#pricing" }]}
             buttonAnimation="slide-up"
-            imageSrc="http://img.b2bpic.net/free-vector/racing-flat_1284-21644.jpg"
+            imageSrc="http://img.b2bpic.net/free-vector/racing-flat_1284-21644.jpg?_wi=1"
             imageAlt="professional go kart racing track"
           />
         </div>
@@ -62,7 +62,7 @@ export default function LandingPage() {
               { title: "Challenging Track", description: "Half-mile asphalt circuit featuring 27 technical turns." },
               { title: "Family Friendly", description: "Safe, professional environment perfect for all skill levels." }
             ]}
-            imageSrc="http://img.b2bpic.net/free-photo/stamped-cars-game-night_23-2148281583.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/stamped-cars-game-night_23-2148281583.jpg?_wi=1"
             imageAlt="aerial view go kart track"
             mediaAnimation="slide-up"
           />
@@ -75,9 +75,9 @@ export default function LandingPage() {
             gridVariant="three-columns-all-equal-width"
             useInvertedBackground={false}
             features={[
-              { title: "Fast Karts", description: "Performance-tuned engines for genuine competitive speed.", imageSrc: "http://img.b2bpic.net/free-photo/car-engine_1373-182.jpg", imageAlt: "go kart engine high speed" },
-              { title: "Safe Environment", description: "High safety standards with professional track marshals.", imageSrc: "http://img.b2bpic.net/free-vector/street-light-minimal-design_53876-100873.jpg", imageAlt: "race track safety barrier" },
-              { title: "Minimal Waits", description: "Fast lines ensure you get back on the track quickly.", imageSrc: "http://img.b2bpic.net/free-photo/city-sparkles-light-streets-night_23-2149057566.jpg", imageAlt: "go kart starting line" }
+              { title: "Fast Karts", description: "Performance-tuned engines for genuine competitive speed.", imageSrc: "http://img.b2bpic.net/free-photo/car-engine_1373-182.jpg?_wi=1", imageAlt: "go kart engine high speed" },
+              { title: "Safe Environment", description: "High safety standards with professional track marshals.", imageSrc: "http://img.b2bpic.net/free-vector/street-light-minimal-design_53876-100873.jpg?_wi=1", imageAlt: "race track safety barrier" },
+              { title: "Minimal Waits", description: "Fast lines ensure you get back on the track quickly.", imageSrc: "http://img.b2bpic.net/free-photo/city-sparkles-light-streets-night_23-2149057566.jpg?_wi=1", imageAlt: "go kart starting line" }
             ]}
             title="Racing Excellence"
             description="Why we are the preferred choice for racers in Maryland."
@@ -104,11 +104,11 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             testimonials={[
-              { id: "t1", name: "Anne Smith", date: "4 months ago", title: "Great nostalgia", quote: "The fast go karts and the breeze was the right amount of fun.", tag: "Birthday", avatarSrc: "http://img.b2bpic.net/free-photo/woman-trying-listening-some-sound_1187-3768.jpg", imageSrc: "http://img.b2bpic.net/free-vector/racing-flat_1284-21644.jpg", imageAlt: "professional go kart racing track" },
-              { id: "t2", name: "Jackie HD", date: "5 months ago", title: "Excellent staff", quote: "My granddaughters loved it. Highly recommended for anyone!", tag: "Family", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-elegant-elderly-woman-wearing-stylish-clothes-isolated_273609-35195.jpg", imageSrc: "http://img.b2bpic.net/free-photo/stamped-cars-game-night_23-2148281583.jpg", imageAlt: "aerial view go kart track" },
-              { id: "t3", name: "Cindy Castrellon", date: "1 year ago", title: "Top-notch cars", quote: "Friendly staff, spotless, well-organized, cars in great condition.", tag: "Fun", avatarSrc: "http://img.b2bpic.net/free-photo/excited-laughing-woman-with-wonderful-smile-wearing-white-tshirt-if-closed-eyes-smiling-enjoying-morning-summer-walking-bridge-city_291650-2602.jpg", imageSrc: "http://img.b2bpic.net/free-photo/car-engine_1373-182.jpg", imageAlt: "go kart engine high speed" },
-              { id: "t4", name: "Marcus V.", date: "2 years ago", title: "Best track", quote: "27 turns make this track really fun. Consistent speed.", tag: "Pro", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-handsome-man-black-shirt-poses-against-dark-background-standing-studio_613910-15100.jpg", imageSrc: "http://img.b2bpic.net/free-vector/street-light-minimal-design_53876-100873.jpg", imageAlt: "race track safety barrier" },
-              { id: "t5", name: "Elena R.", date: "3 months ago", title: "Thrilling experience", quote: "The most exciting afternoon in Maryland. The track layout is brilliant!", tag: "Pro", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-handsome-man-black-shirt-poses-against-dark-background-standing-studio_613910-15100.jpg", imageSrc: "http://img.b2bpic.net/free-photo/city-sparkles-light-streets-night_23-2149057566.jpg", imageAlt: "go kart starting line" }
+              { id: "t1", name: "Anne Smith", date: "4 months ago", title: "Great nostalgia", quote: "The fast go karts and the breeze was the right amount of fun.", tag: "Birthday", avatarSrc: "http://img.b2bpic.net/free-photo/woman-trying-listening-some-sound_1187-3768.jpg", imageSrc: "http://img.b2bpic.net/free-vector/racing-flat_1284-21644.jpg?_wi=2", imageAlt: "professional go kart racing track" },
+              { id: "t2", name: "Jackie HD", date: "5 months ago", title: "Excellent staff", quote: "My granddaughters loved it. Highly recommended for anyone!", tag: "Family", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-elegant-elderly-woman-wearing-stylish-clothes-isolated_273609-35195.jpg", imageSrc: "http://img.b2bpic.net/free-photo/stamped-cars-game-night_23-2148281583.jpg?_wi=2", imageAlt: "aerial view go kart track" },
+              { id: "t3", name: "Cindy Castrellon", date: "1 year ago", title: "Top-notch cars", quote: "Friendly staff, spotless, well-organized, cars in great condition.", tag: "Fun", avatarSrc: "http://img.b2bpic.net/free-photo/excited-laughing-woman-with-wonderful-smile-wearing-white-tshirt-if-closed-eyes-smiling-enjoying-morning-summer-walking-bridge-city_291650-2602.jpg", imageSrc: "http://img.b2bpic.net/free-photo/car-engine_1373-182.jpg?_wi=2", imageAlt: "go kart engine high speed" },
+              { id: "t4", name: "Marcus V.", date: "2 years ago", title: "Best track", quote: "27 turns make this track really fun. Consistent speed.", tag: "Pro", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-handsome-man-black-shirt-poses-against-dark-background-standing-studio_613910-15100.jpg", imageSrc: "http://img.b2bpic.net/free-vector/street-light-minimal-design_53876-100873.jpg?_wi=2", imageAlt: "race track safety barrier" },
+              { id: "t5", name: "Elena R.", date: "3 months ago", title: "Thrilling experience", quote: "The most exciting afternoon in Maryland. The track layout is brilliant!", tag: "Pro", avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-handsome-man-black-shirt-poses-against-dark-background-standing-studio_613910-15100.jpg", imageSrc: "http://img.b2bpic.net/free-photo/city-sparkles-light-streets-night_23-2149057566.jpg?_wi=2", imageAlt: "go kart starting line" }
             ]}
             title="What Racers Say"
             description="Join thousands of happy customers who race at Crofton."
